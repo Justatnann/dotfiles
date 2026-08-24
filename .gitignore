@@ -1,0 +1,11 @@
+# caches
+.cache/
+.local/share/
+
+# secrets
+*.key
+*.pem
+.env
+
+# thumbnails
+.thumbnails/
