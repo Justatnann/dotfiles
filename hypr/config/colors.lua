@@ -1,20 +1,20 @@
 local colors = {
-    bg_dark      = "1c2230",
-    bg           = "283042",
-    bg_light     = "394459",
+    bg_dark      = "0f1524",
+    bg           = "182034",
+    bg_light     = "28344d",
 
-    fg           = "d8dce8",
-    fg_muted     = "a2a9ba",
+    fg           = "ece0c4",
+    fg_muted     = "a8a08c",
 
-    accent_warm  = "fada8c",
-    accent_teal  = "7da89f",
-    accent_pink  = "ba5a6f",
-    accent_green = "4b6b64",
+    accent_warm  = "f4d27a",
+    accent_teal  = "7fa898",
+    accent_pink  = "c9566f",
+    accent_green = "4d7466",
 
-    active_border   = "7da89f",
-    inactive_border = "1c2230",
-    warning         = "fada8c",
-    danger          = "ba5a6f",
+    active_border   = "7fa898",
+    inactive_border = "0f1524",
+    warning         = "f4d27a",
+    danger          = "c9566f",
 }
 
 return colors

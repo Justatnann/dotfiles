@@ -30,3 +30,14 @@ hl.window_rule({
     move = "20 monitor_h-120",
     float = true,
 })
+
+-- Center all floating windows except Zoom
+hl.window_rule({
+  name   = "center-floating",
+  match  = {
+    float = true,
+    -- Match any class that does NOT contain "zoom" or "Zoom"
+    class = "^(?!.*(zoom|Zoom)).*$",
+  },
+  center = true,
+})
